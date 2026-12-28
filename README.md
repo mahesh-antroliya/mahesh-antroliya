@@ -1,6 +1,6 @@
 # Hi, I'm Mahesh Antroliya 👋
  
-** Mobile Architect · Builder · React Native Developer **
+**Mobile Architect · Builder · React Native Developer**
  
 I’m an engineering leader and developer with 10+ years in software engineering, focused on mobile and AI-powered products.
  
