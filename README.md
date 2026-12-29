@@ -8,9 +8,9 @@ I’ve spent most of my career building with React Native, and have shipped 30+ 
  
 ## What I work with
  
-* 📱 **Mobile & Web:** React Native · React · Expo · Android · Next.js
+* 📱 **Mobile & Web:** React Native · React · Expo · Android
 * ☁️ **Cloud & Backend:** Firebase
-* 🤖 **AI & Agentic Coding:** Claude · GitHub Copilot · Gemini · MCP · AI Agents · Skills · Instructions
+* 🤖 **AI & Agentic Coding:** Claude · Gemini · MCP · AI Agents · Skills 
 * ⚡ **Languages:** TypeScript · JavaScript 
 * 🏗️ **Engineering:** Architecture · Developer Experience · Code Review
  
